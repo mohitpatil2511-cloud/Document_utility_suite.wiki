@@ -1,4 +1,4 @@
-# Log Book - Semester Project 1 (2025-26)
+# Log Book - Semester Project 2 (2025-26)
 
 This is a progress log detailing the work done on our semester project **Smart Document Utility Suite (Everything PDF)**.
 
