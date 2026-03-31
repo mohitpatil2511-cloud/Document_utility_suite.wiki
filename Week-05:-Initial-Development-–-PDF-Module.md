@@ -1,4 +1,4 @@
-# Week 5: PDF Tools Development
+# Week 5: Initial Development – PDF Module
 **Date:** 15/03/2026 - 21/03/2026
 
 ---
