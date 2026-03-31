@@ -1,4 +1,4 @@
-# Week 7: Image Tools Development
+# Week 7:  Image Processing Module Development
 **Date:** 29/03/2026 - 04/04/2026
 
 ---
