@@ -4,7 +4,7 @@
 ---
 
 ### ✅ Activities Completed
-Set up Flask backend environment and created main application structure. Implemented basic routes for handling user requests and file uploads. Tested server locally and verified request-response functionality.
+Set up the Flask backend environment and organized the main application structure, including folders for routes, templates, and static files. Implemented basic routes to handle user requests, file uploads, and navigation between different tools in the system. Ran the application on a local server to test functionality and verified the request-response cycle to ensure proper communication between frontend and backend.
 
 ---
 
