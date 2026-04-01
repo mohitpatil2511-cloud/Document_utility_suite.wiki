@@ -4,7 +4,7 @@
 ---
 
 ### ✅ Activities Completed
-Designed system architecture including frontend, backend, and processing modules. Planned data flow from file upload to output generation. Structured tool categories for better organization and user experience.
+Designed the overall system architecture by clearly separating the frontend, backend, and processing modules to ensure smooth functionality and scalability. Planned the complete data flow starting from user file upload, processing through different tools, and generating the final output for download. Structured and categorized tools into sections such as PDF tools, image tools, and AI tools to improve organization, navigation, and overall user experience.
 
 ---
 
