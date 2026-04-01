@@ -3,7 +3,7 @@
 
 ---
 
-### Activities Completed
+### ✅ Activities Completed
 Integrated PDF, image, and AI tools into a single system. Connected frontend with backend routes and ensured smooth navigation. Organized tools into categories for better usability.
 
 ---
