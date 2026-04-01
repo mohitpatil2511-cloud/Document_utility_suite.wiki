@@ -1,4 +1,4 @@
-# Week 4: Backend Setup
+# Week 4: System Design & Architecture Setup
 **Date:** 08/03/2026 - 14/03/2026
 
 ---
