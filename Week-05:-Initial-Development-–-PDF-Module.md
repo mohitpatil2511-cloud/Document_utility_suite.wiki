@@ -4,7 +4,7 @@
 ---
 
 ### ✅ Activities Completed
-Implemented basic PDF tools such as merge, split, and compress using appropriate libraries. Tested different PDF files and verified output correctness. Ensured proper file upload and download functionality.
+Implemented core PDF functionalities such as merging multiple PDF files into a single document, splitting a PDF into individual pages or sections, and compressing PDF files to reduce their size. Utilized appropriate libraries to handle PDF processing efficiently and ensure accurate results. Tested the tools with different PDF files to verify output correctness and ensured smooth file upload and download functionality within the system.
 
 ---
 
