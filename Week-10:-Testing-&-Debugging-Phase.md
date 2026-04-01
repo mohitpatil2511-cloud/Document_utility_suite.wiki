@@ -4,7 +4,7 @@
 ---
 
 ### ✅ Activities Completed
-Performed testing on all modules including file upload, processing, and output generation. Tested edge cases such as invalid files and large file sizes. Fixed bugs and improved system stability.
+Performed comprehensive testing on all modules, including file upload, processing, and output generation, to ensure the system works correctly end-to-end. Tested various edge cases such as invalid file formats, corrupted files, and large file sizes to verify system robustness. Identified and fixed bugs during testing and improved overall system stability and reliability.
 
 ---
 
