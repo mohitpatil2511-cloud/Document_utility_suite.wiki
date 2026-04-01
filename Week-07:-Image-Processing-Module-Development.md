@@ -4,7 +4,7 @@
 ---
 
 ### ✅Activities Completed
-Developed image tools including compression, format conversion, and background removal. Tested different image formats and ensured output quality. Integrated image processing features into the system.
+Developed image processing tools including image compression to reduce file size, format conversion between different image types, and background removal using appropriate libraries. Tested the tools with various image formats such as JPEG, PNG, and WebP to ensure compatibility and maintain output quality. Successfully integrated all image processing features into the system, ensuring smooth interaction with the backend and proper file handling.
 
 ---
 
