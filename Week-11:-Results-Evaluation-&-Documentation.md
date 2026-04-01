@@ -3,8 +3,8 @@
 
 ---
 
-### Activities Completed
-Prepared project documentation including system architecture, workflow, and tool descriptions. Collected screenshots and organized outputs for report. Ensured all modules are clearly explained.
+### ✅ Activities Completed
+Prepared detailed project documentation covering system architecture, workflow, and descriptions of all implemented tools and modules. Collected relevant screenshots of system outputs and organized them properly to include in the final report. Ensured that each module and feature is clearly explained in a structured manner for better understanding and presentation.
 
 ---
 
