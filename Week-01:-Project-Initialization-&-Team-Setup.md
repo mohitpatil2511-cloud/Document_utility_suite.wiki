@@ -3,7 +3,7 @@
 
 ---
 
-### ✅ Activities Completed
+###  Activities Completed
 Studied the project idea of Smart Document Utility Suite and understood the need for combining multiple document tools in one platform. Explored existing tools like Smallpdf and identified their limitations in handling multiple operations together. Analyzed how PDF, image, and AI tools can be integrated into a single system.
 
 ---
