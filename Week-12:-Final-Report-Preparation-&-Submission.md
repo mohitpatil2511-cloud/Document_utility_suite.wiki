@@ -3,7 +3,7 @@
 
 ---
 
-### ✅Activities Completed
+### Activities Completed
 Completed the final project report by compiling all sections including introduction, system design, implementation details, and results. Verified all functionalities of the system to ensure that every module works correctly and consistently. Reviewed the entire project, fixed any remaining issues or minor bugs, and prepared the system for final submission and demonstration.
 
 ---
