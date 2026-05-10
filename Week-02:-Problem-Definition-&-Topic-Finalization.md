@@ -3,7 +3,7 @@
 
 ---
 
-### ✅ Activities Completed
+###  Activities Completed
 Collected functional requirements such as file upload, processing, and download system. Identified system modules including PDF processing, image tools, and AI-based features. Understood user needs like fast processing, privacy, and ease of use.
 
 ---
